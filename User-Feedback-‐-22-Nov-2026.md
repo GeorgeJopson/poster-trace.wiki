@@ -22,3 +22,4 @@ Next steps:
 1) Improve registering flow (wizard, so you can't go wrong)
 2) Improve analytics page (remove scan distribution graph)
 3) Improve positioning of the QR codes
+4) Improve performance
